@@ -6,7 +6,7 @@ A simple PDF reader for Android. Open, read, search. That's it.
 
 ## What it does
 
-- **All your PDFs in one list**, with what you opened recently on top. Turn folders off with **Choose folders**.
+- **All your PDFs in one list**, with what you opened recently on top. Turn folders off under **Settings**.
 - **Opens where you stopped.**
 - **Search** in the whole PDF and step through the results.
 - **Dark pages** for reading at night.
@@ -20,7 +20,15 @@ A simple PDF reader for Android. Open, read, search. That's it.
 2. Open the file. Android asks once whether your browser may install apps: allow it, go back and tap **Install**.
 3. Open LTC PDF. Tap **Allow access**, see below.
 
-You need Android 13 or newer and a 64-bit (arm64) phone, which is nearly every phone from recent years. Updates install over the old version and keep your settings.
+You need Android 13 or newer and a 64-bit (arm64) phone, which is nearly every phone from recent years.
+
+### Updates
+
+When there's a new version, a line appears at the top the next time you open the app. Tap **View** to see what's new and **Update** to install it. Your settings stay.
+
+The first time, Android asks whether LTC PDF may install apps. Allow it, go back and tap **Update** again. Android then shows its own install screen.
+
+**Settings** shows your version at the top, with the button **Check for updates**. Turn off **Check automatically** if you only want to check yourself. Version 1.1 and older can't do this yet: install the new version once from the download link.
 
 Android only shows PDFs to apps with **All files access**. The app opens that settings screen for you: turn on **Allow access to manage all files** and go back. The app uses it to find PDFs and to move one to the trash when you ask.
 
@@ -35,7 +43,7 @@ To open PDFs from other apps with it: tap a PDF, choose LTC PDF and then **Alway
 
 ## Privacy
 
-The app has no internet permission, so it can't send anything. No account, no ads, no tracking. If you have Android's own backup turned on, that backup also holds what this app remembers, such as your settings, what you opened and where you stopped.
+The app uses the internet for one thing: looking on GitHub for a new version, at most once a day, and downloading it if you tap **Update**. Nothing about you or your PDFs is sent. As with any website, GitHub does see your IP address. You can turn it off in **Settings**. No account, no ads, no tracking. If you have Android's own backup turned on, that backup also holds what this app remembers, such as your settings, what you opened and where you stopped.
 
 ## Build it yourself
 

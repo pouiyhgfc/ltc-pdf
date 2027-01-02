@@ -7,7 +7,8 @@ A simple PDF reader.
 - All your PDFs in one list
 - Opens where you stopped
 - Search, and dark pages for the night
-- Free, no ads, no internet
+- Free, no ads, no account
+- Tells you when there's a new version
 
 ## Install
 

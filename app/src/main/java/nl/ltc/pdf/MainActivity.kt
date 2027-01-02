@@ -51,6 +51,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
 import nl.ltc.deel.ALLE_BESTANDEN
+import nl.ltc.deel.UpdateRegel
 import nl.ltc.deel.Balk
 import nl.ltc.deel.Document
 import nl.ltc.deel.Knop
@@ -87,7 +88,7 @@ class MainActivity : LtcActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         toonLtc {
-            MetAlleBestanden("LTC PDF", "Android only shows PDFs to apps with access to all files. Turn that on in the next screen and go back. Nothing is sent to the internet.") { PdfLijst() }
+            MetAlleBestanden("LTC PDF", "Android only shows PDFs to apps with access to all files. Turn that on in the next screen and go back. Your PDFs never leave your phone.") { PdfLijst() }
         }
     }
 }
@@ -132,8 +133,9 @@ private fun PdfLijst(model: PdfModel = viewModel()) {
             if (zoekt != null) ZoekKop(zoekt.orEmpty(), "Search for a PDF", { zoekt = it }, { zoekt = null })
             else Kop("PDFs") {
                 Knop(Deel.drawable.ic_zoeken, "Search", { zoekt = "" })
-                Knop(Deel.drawable.ic_map, "Choose folders", { mappenOpen = true })
+                Knop(Deel.drawable.ic_instellingen, "Settings", { mappenOpen = true })
             }
+            UpdateRegel()
             when {
                 alles == null -> Unit
                 zichtbaar.isEmpty() && laatst.isEmpty() -> Leeg("No PDFs yet", "A PDF you download or get in WhatsApp shows up here.", if (alles.isNullOrEmpty()) null else "Choose folders") { mappenOpen = true }
