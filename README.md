@@ -2,7 +2,7 @@
 
 A simple PDF reader.
 
-[<img src="docs/download.svg" alt="Download LTC PDF" width="360">](https://github.com/pouiyhgfc/ltc-pdf/raw/download/LTC-PDF.apk)
+[<img src="docs/download.svg" alt="Download LTC PDF" width="360">](https://github.com/pouiyhgfc/ltc-pdf/releases/latest/download/LTC-PDF.apk)
 
 - All your PDFs in one list
 - Opens where you stopped

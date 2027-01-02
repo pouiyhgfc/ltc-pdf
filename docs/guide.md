@@ -16,7 +16,7 @@ A simple PDF reader for Android. Open, read, search. That's it.
 
 ## Install
 
-1. On your phone, tap [this download link](https://github.com/pouiyhgfc/ltc-pdf/raw/download/LTC-PDF.apk). Your browser may warn about `.apk` files: choose to download anyway.
+1. On your phone, tap [this download link](https://github.com/pouiyhgfc/ltc-pdf/releases/latest/download/LTC-PDF.apk). Your browser may warn about `.apk` files: choose to download anyway.
 2. Open the file. Android asks once whether your browser may install apps: allow it, go back and tap **Install**.
 3. Open LTC PDF. Tap **Allow access**, see below.
 
