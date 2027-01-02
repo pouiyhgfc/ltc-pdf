@@ -19,6 +19,10 @@ De sleutel staat nooit in de repo. Alleen met deze sleutel gaat een nieuwe versi
 Zonder `LTC_SLEUTEL` wordt de standaardsleutel van Android gebruikt, alleen om te proberen.
 Controle: `apksigner verify --print-certs app-release.apk`; de SHA-256 van het certificaat begint met `b83e300d`.
 
+## Nieuwe versie uitbrengen
+De downloadknop in de README wijst naar `LTC-PDF.apk` op de branch `download`. Die branch bevat alleen de app, zodat `main` klein blijft.
+Ondertekende app bouwen, op `download` het bestand vervangen, en op `main` versie en grootte in `docs/download.svg` bijwerken.
+
 ## Om te weten
 - androidx.pdf 1.0.0-beta01: bij een nieuwe versie kunnen namen veranderen.
 - De pdf wordt gelezen in een afgeschermd proces (`SandboxedPdfLoader`).
