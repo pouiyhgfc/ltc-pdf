@@ -22,6 +22,10 @@ A simple PDF reader for Android. Open, read, search. That's it.
 
 You need Android 13 or newer and a 64-bit (arm64) phone, which is nearly every phone from recent years.
 
+Android only shows PDFs to apps with **All files access**. The app opens that settings screen for you: turn on **Allow access to manage all files** and go back. The app uses it to find PDFs and to move one to the trash when you ask.
+
+To open PDFs from other apps with it: tap a PDF, choose LTC PDF and then **Always**. If another app opens by itself, go to that app's info in Android settings and clear its defaults.
+
 ### Updates
 
 When there's a new version, a line appears at the top the next time you open the app. Tap **View** to see what's new and **Update** to install it. Your settings stay.
@@ -29,10 +33,6 @@ When there's a new version, a line appears at the top the next time you open the
 The first time, Android asks whether LTC PDF may install apps. Allow it, go back and tap **Update** again. Android then shows its own install screen.
 
 **Settings** shows your version at the top, with the button **Check for updates**. Turn off **Check automatically** if you only want to check yourself. Version 1.1 and older can't do this yet: install the new version once from the download link.
-
-Android only shows PDFs to apps with **All files access**. The app opens that settings screen for you: turn on **Allow access to manage all files** and go back. The app uses it to find PDFs and to move one to the trash when you ask.
-
-To open PDFs from other apps with it: tap a PDF, choose LTC PDF and then **Always**. If another app opens by itself, go to that app's info in Android settings and clear its defaults.
 
 ## Good to know
 
